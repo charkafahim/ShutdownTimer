@@ -155,6 +155,7 @@ ShutdownTimer/
 
 ## License
 
-No license is included yet. Until a license is chosen and added, the repository is publicly viewable but other people do not automatically have permission to reuse, modify, or redistribute the code.
+## License
 
-If you want to allow broad reuse, review a permissive license such as the MIT License and add its complete text in a file named `LICENSE`.
+This project is licensed under the MIT License.
+See the [LICENSE](LICENSE) file for details.
