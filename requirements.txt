@@ -1,0 +1,2 @@
+# Essentials is the smaller Qt package; the app needs nothing from the add-ons.
+PySide6-Essentials>=6.6,<7
