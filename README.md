@@ -95,7 +95,16 @@ py -m pytest -q
 py -m PyInstaller --noconfirm --clean ShutdownTimer.spec
 ```
 
-The executable is not code-signed. Windows SmartScreen or antivirus software may display a warning for an unsigned executable.
+**Windows SmartScreen Warning**
+
+When launching ShutdownTimer for the first time, Windows may show a Microsoft Defender SmartScreen warning because the application is not digitally signed.
+
+If you downloaded the executable from the official [GitHub Releases](https://github.com/charkafahim/ShutdownTimer/releases) page:
+
+1. Click **More info**.
+2. Click **Run anyway** to launch the application.
+
+Only proceed if you downloaded the executable from the official repository.
 
 ## Run the tests
 
