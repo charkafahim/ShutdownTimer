@@ -16,6 +16,20 @@ A lightweight Windows desktop utility for scheduling an automatic PC shutdown. I
 - Rotating application log at `%LOCALAPPDATA%\ShutdownTimer\app.log`.
 - `--dry-run` mode for safe testing.
 
+## Screenshots
+
+### Main Interface
+
+![Shutdown Timer main interface](assets/screenshots/Interface.png)
+
+### Active Countdown Prompt
+
+![Shutdown Timer active countdown confirmation](assets/screenshots/Prompt.png)
+
+### Invalid Value Caution
+
+![Shutdown Timer Invalid Value Caution](assets/screenshots/Limit.png)
+
 ## Safety notes
 
 **Save your work before scheduling a shutdown.** When the countdown expires, the app asks Windows to shut down using:
